@@ -1,36 +1,36 @@
 {
   "schema": 1,
   "channel": "nightly",
-  "version": "v0.2.14-2fd5f8b",
-  "released_at": "2026-12-19T20:04:36Z",
-  "expires_at": "2027-01-02T20:04:36Z",
+  "version": "v0.2.14-8ff4301",
+  "released_at": "2026-12-20T22:26:45Z",
+  "expires_at": "2027-01-03T22:26:45Z",
   "min_from": "v0.1.0",
-  "notes_url": "https://github.com/Daharness/daharness/releases/tag/v0.2.14-2fd5f8b",
+  "notes_url": "https://github.com/Daharness/daharness/releases/tag/v0.2.14-8ff4301",
   "artifacts": {
     "linux-aarch64": {
-      "url": "https://github.com/Daharness/daharness/releases/download/v0.2.14-2fd5f8b/cpilot-linux-aarch64.tar.gz",
-      "sha256": "2f761b7a671ec9f9fb8525462769cf8bd08e74e8ca78e855ad4dbc0db32e8e6e",
-      "size": 143704857
+      "url": "https://github.com/Daharness/daharness/releases/download/v0.2.14-8ff4301/cpilot-linux-aarch64.tar.gz",
+      "sha256": "79470f1001705ad55bd64cf4644d66d818d789f7d7514ca05a2cc7f269370de8",
+      "size": 143797804
     },
     "linux-aarch64-musl": {
-      "url": "https://github.com/Daharness/daharness/releases/download/v0.2.14-2fd5f8b/cpilot-linux-aarch64-musl.tar.gz",
-      "sha256": "c0a591ed0a991506b1e5cadfb776575dfcc14e0333d3776fe00dc07185e36889",
-      "size": 57742340
+      "url": "https://github.com/Daharness/daharness/releases/download/v0.2.14-8ff4301/cpilot-linux-aarch64-musl.tar.gz",
+      "sha256": "bcbe4e80c06c65fddecd75a9bb93c988e590f42f7b6f8398d5b658d7a9dfd033",
+      "size": 57822727
     },
     "linux-x86_64": {
-      "url": "https://github.com/Daharness/daharness/releases/download/v0.2.14-2fd5f8b/cpilot-linux-x86_64.tar.gz",
-      "sha256": "1ce7066c1f1e29d7b447ba4381fcb7402f90e5e0a1f99cdffc41cda735ba864b",
-      "size": 144451574
+      "url": "https://github.com/Daharness/daharness/releases/download/v0.2.14-8ff4301/cpilot-linux-x86_64.tar.gz",
+      "sha256": "bdddb638f2c94a9aa70f4577b8206c0d4fc29cfa45336af702d5963412bd4278",
+      "size": 144551275
     },
     "macos-aarch64": {
-      "url": "https://github.com/Daharness/daharness/releases/download/v0.2.14-2fd5f8b/cpilot-macos-aarch64.tar.gz",
-      "sha256": "c262813a89b99ae554d96ca49d9349bd0fd4e9b98552cdcb43036e6f85d8d3b3",
-      "size": 140904408
+      "url": "https://github.com/Daharness/daharness/releases/download/v0.2.14-8ff4301/cpilot-macos-aarch64.tar.gz",
+      "sha256": "466f4295442dea4c998e7cdcbab313a8c39a91f8b24db228013cd9557d7e1b62",
+      "size": 141000682
     },
     "macos-x86_64": {
-      "url": "https://github.com/Daharness/daharness/releases/download/v0.2.14-2fd5f8b/cpilot-macos-x86_64.tar.gz",
-      "sha256": "0af4418e3eca21a0c68462b613e0d3c13be5f3427e709190bc36fa4bd51d4d15",
-      "size": 141165449
+      "url": "https://github.com/Daharness/daharness/releases/download/v0.2.14-8ff4301/cpilot-macos-x86_64.tar.gz",
+      "sha256": "61e0a27a99b9415853bc7d3c6476dc13b0d37bb438ea503b6833fa2fb66b6c53",
+      "size": 141282129
     }
   }
 }
